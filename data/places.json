@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Manali",
+        "type": "mountains",
+        "budget": "medium",
+        "best_time": "October to February",
+        "activities": ["skiing", "snowfall", "mountain trekking"]
+    },
+    {
+        "name": "Goa",
+        "type": "beach",
+        "budget": "medium",
+        "best_time": "November to February",
+        "activities": ["beaches", "nightlife", "water sports"]
+    },
+    {
+        "name": "Jaipur",
+        "type": "heritage",
+        "budget": "low",
+        "best_time": "October to March",
+        "activities": ["forts", "palaces", "local markets"]
+    },
+    {
+        "name": "Ladakh",
+        "type": "mountains",
+        "budget": "high",
+        "best_time": "May to September",
+        "activities": ["biking", "lakes", "monasteries"]
+    },
+    {
+        "name": "Kerala",
+        "type": "nature",
+        "budget": "medium",
+        "best_time": "September to March",
+        "activities": ["backwaters", "ayurveda", "boating"]
+    }
+]
